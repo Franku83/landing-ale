@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gemini --version)",
+      "Bash(gemini --skip-trust -p 'Analyze this Next.js 14 landing page project for an automotive mechanic and tell me which files are straightforward/boilerplate \\(good for you to generate\\) vs complex \\(architectural decisions, animation logic, business logic\\). Be concise. *)"
+    ]
+  }
+}
